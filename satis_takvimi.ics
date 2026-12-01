@@ -6,7 +6,7 @@ X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
 UID:tr-tr-muzik-deniz-kabu-oceavans-orientalist@bilet-takip
-DTSTAMP:20261201T155932Z
+DTSTAMP:20261201T175126Z
 DTSTART:20261201T170000Z
 DTEND:20261201T171500Z
 SUMMARY:🎟️ Satış: Deniz Kabu / Oceavans Orientalist
@@ -20,23 +20,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-intizar@bilet-takip
-DTSTAMP:20261201T155932Z
-DTSTART:20261130T170000Z
-DTEND:20261130T171500Z
-SUMMARY:🎟️ Satış: İntizar
-LOCATION:Forsa PSM
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/intizar?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/intizar?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: İntizar
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-tiyatro-pinar-fidan-stand-up-modasahne@bilet-takip
-DTSTAMP:20261201T155932Z
+DTSTAMP:20261201T175126Z
 DTSTART:20261202T170000Z
 DTEND:20261202T171500Z
 SUMMARY:🎟️ Satış: Pınar Fidan Stand Up
