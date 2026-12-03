@@ -5,17 +5,62 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
-UID:tr-tr-tiyatro-pinar-fidan-stand-up-modasahne@bilet-takip
-DTSTAMP:20261203T151508Z
-DTSTART:20261202T170000Z
-DTEND:20261202T171500Z
-SUMMARY:🎟️ Satış: Pınar Fidan Stand Up
-LOCATION:Forsa Performans Sanatları Merkezi
-DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne?cinemaBranchId=40620
+UID:tr-tr-muzik-cem-adrian-ibb-kultur@bilet-takip
+DTSTAMP:20261203T172108Z
+DTSTART:20261204T170000Z
+DTEND:20261204T171500Z
+SUMMARY:🎟️ Satış: Cem Adrian - İBB Kültür
+LOCATION:Forsa PSM
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/cem-adrian-ibb-kultur?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/cem-adrian-ibb-kultur?cinemaBranchId=40620
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Pınar Fidan Stand Up
+DESCRIPTION:15 dk sonra satış: Cem Adrian - İBB Kültür
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-tiyatro-ali-congun-ibb-kultur@bilet-takip
+DTSTAMP:20261203T172108Z
+DTSTART:20261209T170000Z
+DTEND:20261209T171500Z
+SUMMARY:🎟️ Satış: Ali Congun İBB Kültür
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/ali-congun-ibb-kultur?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/tiyatro/ali-congun-ibb-kultur?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Ali Congun İBB Kültür
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-tiyatro-ejder-sofrasi@bilet-takip
+DTSTAMP:20261203T172108Z
+DTSTART:20261209T150000Z
+DTEND:20261209T151500Z
+SUMMARY:🎟️ Satış: Ejder Sofrası
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/ejder-sofrasi?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/tiyatro/ejder-sofrasi?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Ejder Sofrası
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-tiyatro-seda-yuz-acilis-seckin-yavas@bilet-takip
+DTSTAMP:20261203T172108Z
+DTSTART:20261205T170000Z
+DTEND:20261205T171500Z
+SUMMARY:🎟️ Satış: Seda Yüz Açılış : Seçkin Yavaş
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/seda-yuz-acilis-seckin-yavas?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/tiyatro/seda-yuz-acilis-seckin-yavas?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Seda Yüz Açılış : Seçkin Yavaş
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
