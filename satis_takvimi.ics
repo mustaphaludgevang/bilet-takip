@@ -5,8 +5,83 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
+UID:tr-tr-muzik-ayhan-sicimoglu-harikalar-bandosu@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261222T170000Z
+DTEND:20261222T171500Z
+SUMMARY:🎟️ Satış: Ayhan Sicimoğlu Harikalar Bandosu
+LOCATION:Forsa PSM
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/ayhan-sicimoglu-harikalar-bandosu?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/ayhan-sicimoglu-harikalar-bandosu?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Ayhan Sicimoğlu Harikalar Bandosu
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-muzik-baba-zula@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261220T170000Z
+DTEND:20261220T171500Z
+SUMMARY:🎟️ Satış: BaBa ZuLa
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/baba-zula?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/baba-zula?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: BaBa ZuLa
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-muzik-barabar-konser@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261217T170000Z
+DTEND:20261217T171500Z
+SUMMARY:🎟️ Satış: Barabar Konseri
+LOCATION:Forsa PSM
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/barabar-konser?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/barabar-konser?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Barabar Konseri
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-muzik-bulent-ortacgil-kadin-sesi-degmis-sarkilar-vigor@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261215T170000Z
+DTEND:20261215T171500Z
+SUMMARY:🎟️ Satış: Bülent Ortaçgil - Kadın Sesi Değmiş Şarkılar
+LOCATION:Forsa PSM
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/bulent-ortacgil-kadin-sesi-degmis-sarkilar-vigor?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/bulent-ortacgil-kadin-sesi-degmis-sarkilar-vigor?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Bülent Ortaçgil - Kadın Sesi Değmiş Şarkılar
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-muzik-can-bonomo@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261223T170000Z
+DTEND:20261223T171500Z
+SUMMARY:🎟️ Satış: Can Bonomo
+LOCATION:Forsa PSM
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/can-bonomo?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/can-bonomo?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Can Bonomo
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-tr-muzik-cem-adrian-ibb-kultur@bilet-takip
-DTSTAMP:20261205T160033Z
+DTSTAMP:20261205T164855Z
 DTSTART:20261204T170000Z
 DTEND:20261204T171500Z
 SUMMARY:🎟️ Satış: Cem Adrian - İBB Kültür
@@ -20,8 +95,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:tr-tr-muzik-dodan@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261213T170000Z
+DTEND:20261213T171500Z
+SUMMARY:🎟️ Satış: Dodan
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/dodan?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/dodan?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Dodan
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-tr-muzik-ezgi-koker-sezen-aksu-alaturca-project-konser@bilet-takip
-DTSTAMP:20261205T160033Z
+DTSTAMP:20261205T164855Z
 DTSTART:20261205T120000Z
 DTEND:20261205T121500Z
 SUMMARY:🎟️ Satış: Ezgi Köker "Sezen Aksu Alaturca Project" Konser
@@ -35,8 +125,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:tr-tr-muzik-kiz-kiza-kiyamet@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261216T170000Z
+DTEND:20261216T171500Z
+SUMMARY:🎟️ Satış: Kız Kıza Kıyamet: Eda Baba\, Sena Gül\, Gülinler\, Deniz Tekin\, Yasemin Mori
+LOCATION:Forsa PSM
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/kiz-kiza-kiyamet?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/kiz-kiza-kiyamet?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Kız Kıza Kıyamet: Eda Baba\, Sena Gül\, Gülinler\, Deniz Tekin\, Yasemin Mori
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-tr-muzik-oda-muzigi-duo@bilet-takip
-DTSTAMP:20261205T160033Z
+DTSTAMP:20261205T164855Z
 DTSTART:20261205T120000Z
 DTEND:20261205T121500Z
 SUMMARY:🎟️ Satış: Oda Müziği Duo
@@ -51,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-ali-congun-ibb-kultur@bilet-takip
-DTSTAMP:20261205T160033Z
+DTSTAMP:20261205T164855Z
 DTSTART:20261209T170000Z
 DTEND:20261209T171500Z
 SUMMARY:🎟️ Satış: Ali Congun İBB Kültür
@@ -65,8 +170,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261224T170000Z
+DTEND:20261224T171500Z
+SUMMARY:🎟️ Satış: Anna K
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/anna-k-ibb-kultur?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/tiyatro/anna-k-ibb-kultur?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Anna K
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-tr-tiyatro-ejder-sofrasi@bilet-takip
-DTSTAMP:20261205T160033Z
+DTSTAMP:20261205T164855Z
 DTSTART:20261209T150000Z
 DTEND:20261209T151500Z
 SUMMARY:🎟️ Satış: Ejder Sofrası
@@ -80,8 +200,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:tr-tr-tiyatro-endophasia@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261221T170000Z
+DTEND:20261221T171500Z
+SUMMARY:🎟️ Satış: Endophasia
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/endophasia?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/tiyatro/endophasia?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: Endophasia
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tr-tr-tiyatro-seda-yuz-acilis-seckin-yavas@bilet-takip
-DTSTAMP:20261205T160033Z
+DTSTAMP:20261205T164855Z
 DTSTART:20261206T170000Z
 DTEND:20261206T171500Z
 SUMMARY:🎟️ Satış: Seda Yüz Açılış : Seçkin Yavaş
@@ -91,6 +226,21 @@ URL:https://biletinial.com/tr-tr/tiyatro/seda-yuz-acilis-seckin-yavas?cinemaBran
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:15 dk sonra satış: Seda Yüz Açılış : Seçkin Yavaş
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tr-tr-tiyatro-tuzbiber-4lu-stand-up-hillside@bilet-takip
+DTSTAMP:20261205T164855Z
+DTSTART:20261214T170000Z
+DTEND:20261214T171500Z
+SUMMARY:🎟️ Satış: TuzBiber 4'lü Stand Up
+LOCATION:Forsa Performans Sanatları Merkezi
+DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/tuzbiber-4lu-stand-up-hillside?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/tiyatro/tuzbiber-4lu-stand-up-hillside?cinemaBranchId=40620
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 dk sonra satış: TuzBiber 4'lü Stand Up
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
