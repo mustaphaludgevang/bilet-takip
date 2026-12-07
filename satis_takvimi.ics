@@ -6,7 +6,7 @@ X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
 UID:tr-tr-muzik-ayhan-sicimoglu-harikalar-bandosu@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261222T170000Z
 DTEND:20261222T171500Z
 SUMMARY:🎟️ Satış: Ayhan Sicimoğlu Harikalar Bandosu
@@ -20,23 +20,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-ayse-gursoy-neriman-ulusu-mehmet-gumus@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Ayşe Gürsoy & Neriman Ulusu & Mehmet Gümüş
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/ayse-gursoy-neriman-ulusu-mehmet-gumus?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/ayse-gursoy-neriman-ulusu-mehmet-gumus?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Ayşe Gürsoy & Neriman Ulusu & Mehmet Gümüş
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-baba-zula@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261220T170000Z
 DTEND:20261220T171500Z
 SUMMARY:🎟️ Satış: BaBa ZuLa
@@ -51,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-barabar-konser@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261217T170000Z
 DTEND:20261217T171500Z
 SUMMARY:🎟️ Satış: Barabar Konseri
@@ -65,23 +50,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-bora-duran@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Bora Duran
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/bora-duran?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/bora-duran?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Bora Duran
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-bulent-ortacgil-kadin-sesi-degmis-sarkilar-vigor@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261215T170000Z
 DTEND:20261215T171500Z
 SUMMARY:🎟️ Satış: Bülent Ortaçgil - Kadın Sesi Değmiş Şarkılar
@@ -96,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-can-bonomo@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261223T170000Z
 DTEND:20261223T171500Z
 SUMMARY:🎟️ Satış: Can Bonomo
@@ -110,38 +80,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-cihan-celik-servet-kocakaya@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Cihan Çelik & Servet Kocakaya
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/cihan-celik-servet-kocakaya?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/cihan-celik-servet-kocakaya?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Cihan Çelik & Servet Kocakaya
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-dil-tengi-alican-ozveren@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Dil Tengi - Alican Özveren
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/dil-tengi-alican-ozveren?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/dil-tengi-alican-ozveren?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Dil Tengi - Alican Özveren
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-dodan@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261213T170000Z
 DTEND:20261213T171500Z
 SUMMARY:🎟️ Satış: Dodan
@@ -155,23 +95,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-grup-abdal-ibb-kultur@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Grup Abdal
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/grup-abdal-ibb-kultur?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/grup-abdal-ibb-kultur?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Grup Abdal
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-kiz-kiza-kiyamet@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261216T170000Z
 DTEND:20261216T171500Z
 SUMMARY:🎟️ Satış: Kız Kıza Kıyamet: Eda Baba\, Sena Gül\, Gülinler\, Deniz Tekin\, Yasemin Mori
@@ -185,83 +110,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-mazlum-cimen@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Mazlum Çimen
+UID:tr-tr-muzik-vuslatin-sedasi-tasavvuf-muzigi-konseri-ve-sema-mukabelesi@bilet-takip
+DTSTAMP:20261207T162646Z
+DTSTART:20261209T120000Z
+DTEND:20261209T121500Z
+SUMMARY:🎟️ Satış: Vuslatın Sedası: Tasavvuf Müziği Konseri ve Sema Mukabelesi Feyzullah Çelebi & PROF.DR. Mim Kemal Öke
 LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/mazlum-cimen?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/mazlum-cimen?cinemaBranchId=40620
+DESCRIPTION:https://biletinial.com/tr-tr/muzik/vuslatin-sedasi-tasavvuf-muzigi-konseri-ve-sema-mukabelesi?cinemaBranchId=40620
+URL:https://biletinial.com/tr-tr/muzik/vuslatin-sedasi-tasavvuf-muzigi-konseri-ve-sema-mukabelesi?cinemaBranchId=40620
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Mazlum Çimen
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-nese-akay@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Neşe Akay
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/nese-akay?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/nese-akay?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Neşe Akay
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-onur-san@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Onur Şan
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/onur-san?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/onur-san?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Onur Şan
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-serhat-atasoy-uc-ayak-ercan-kilkil-ertan-tekin-seyhmus-fidan@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Serhat Atasoy & Üç Ayak - Ercan Kılkıl\, Ertan Tekin\, Şeyhmus Fidan
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/serhat-atasoy-uc-ayak-ercan-kilkil-ertan-tekin-seyhmus-fidan?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/serhat-atasoy-uc-ayak-ercan-kilkil-ertan-tekin-seyhmus-fidan?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Serhat Atasoy & Üç Ayak - Ercan Kılkıl\, Ertan Tekin\, Şeyhmus Fidan
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-sinan-gungor-leman-sam@bilet-takip
-DTSTAMP:20261207T151634Z
-DTSTART:20261206T160000Z
-DTEND:20261206T161500Z
-SUMMARY:🎟️ Satış: Sinan Güngör & Leman Sam
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/sinan-gungor-leman-sam?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/sinan-gungor-leman-sam?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Sinan Güngör & Leman Sam
+DESCRIPTION:15 dk sonra satış: Vuslatın Sedası: Tasavvuf Müziği Konseri ve Sema Mukabelesi Feyzullah Çelebi & PROF.DR. Mim Kemal Öke
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-ali-congun-ibb-kultur@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261209T170000Z
 DTEND:20261209T171500Z
 SUMMARY:🎟️ Satış: Ali Congun İBB Kültür
@@ -276,7 +141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261224T170000Z
 DTEND:20261224T171500Z
 SUMMARY:🎟️ Satış: Anna K
@@ -291,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-ejder-sofrasi@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261209T150000Z
 DTEND:20261209T151500Z
 SUMMARY:🎟️ Satış: Ejder Sofrası
@@ -306,7 +171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-endophasia@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261221T170000Z
 DTEND:20261221T171500Z
 SUMMARY:🎟️ Satış: Endophasia
@@ -321,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-seda-yuz-acilis-seckin-yavas@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261206T170000Z
 DTEND:20261206T171500Z
 SUMMARY:🎟️ Satış: Seda Yüz Açılış : Seçkin Yavaş
@@ -336,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-tuzbiber-4lu-stand-up-hillside@bilet-takip
-DTSTAMP:20261207T151634Z
+DTSTAMP:20261207T162646Z
 DTSTART:20261214T170000Z
 DTEND:20261214T171500Z
 SUMMARY:🎟️ Satış: TuzBiber 4'lü Stand Up
