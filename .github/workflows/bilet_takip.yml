@@ -10,6 +10,10 @@ on:
         description: "Sahte test sayfasıyla dene (gerçek state'e dokunmaz)"
         type: boolean
         default: false
+      duyuru_test:
+        description: "Öğrenci ücretsiz bilet duyurularını bildirim göndermeden dene"
+        type: boolean
+        default: false
       ozet_gonder:
         description: "Sadece yaklaşan satışların özetini tek bildirimle gönder"
         type: boolean
@@ -60,6 +64,13 @@ jobs:
         if: ${{ !inputs.test_modu }}
         run: python takip.py
 
+      - name: Öğrenci ücretsiz bilet duyuruları
+        if: ${{ !inputs.test_modu }}
+        continue-on-error: true
+        env:
+          DRY: ${{ inputs.duyuru_test && '1' || '0' }}
+        run: python duyuru_takip.py
+
       - name: TEST - sahte sayfayla çalıştır
         if: ${{ inputs.test_modu }}
         env:
@@ -76,7 +87,7 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events_state.json satis_takvimi.ics 2>/dev/null || true
+          git add events_state.json satis_takvimi.ics duyuru_state.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Değişiklik yok."
             exit 0
