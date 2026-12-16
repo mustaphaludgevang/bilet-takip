@@ -41,10 +41,12 @@ SORGULAR = [
     'öğrencilere ücretsiz konser İstanbul',
     'öğrencilere ücretsiz etkinlik İstanbul',
     'gençlere ücretsiz bilet İstanbul öğrenci',
+    '"Son Dakika Koltuğum" Zorlu PSM',
+    '"PSM Genç" öğrenci',
 ]
 
 # Haber metninde bunlardan biri ve "öğrenci" geçmeli
-UCRETSIZ = ["ücretsiz", "bedava", "askıda bilet", "davetiye", "ücret alınmayacak", "ücret alınmadan"]
+UCRETSIZ = ["1 tl", "son dakika koltuğum", "ücretsiz", "bedava", "askıda bilet", "davetiye", "ücret alınmayacak", "ücret alınmadan"]
 # Başlıkta kültür-sanat bağlamı şart (kurs, çorba, yazılım vb. haberleri eler)
 KULTUR = ["bilet", "tiyatro", "konser", "etkinlik", "sahne", "festival", "müze", "sergi", "sinema",
           "opera", "bale", "gösteri", "dinleti", "oyun", "stand-up", "stand up", "film", "caz", "resital"]
