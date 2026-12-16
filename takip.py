@@ -816,6 +816,32 @@ def send_summary(state: dict) -> bool:
                   VENUE_PAGES[0]["url"], priority="high", tags="clipboard")
 
 
+FAIL_ALERT_AFTER = int(os.environ.get("FAIL_ALERT_AFTER", "3"))  # üst üste kaç başarısız taramada uyarılsın
+
+
+def track_scrape_health(state: dict, ok: bool) -> None:
+    """Tek bir başarısız taramayı yok say; üst üste FAIL_ALERT_AFTER tarama okunamazsa
+    telefona bir kez uyarı gönder, düzelince de bir kez 'tekrar okunuyor' bildir."""
+    if ok:
+        if state.get("scrape_alert_sent"):
+            notify("✅ Biletinial yeniden okunuyor",
+                   "Takip sistemi siteyi tekrar okuyabiliyor, her şey normale döndü.",
+                   VENUE_PAGES[0]["url"], tags="white_check_mark")
+        state["scrape_fail_streak"] = 0
+        state["scrape_alert_sent"] = False
+        return
+    streak = state.get("scrape_fail_streak", 0) + 1
+    state["scrape_fail_streak"] = streak
+    print(f"! Tarama başarısız ({streak}. kez üst üste)")
+    if streak >= FAIL_ALERT_AFTER and not state.get("scrape_alert_sent"):
+        if notify("⚠️ Biletinial okunamıyor",
+                  f"Son {streak} tarama (yaklaşık {streak} saat) siteden etkinlik okuyamadı. "
+                  "Site değişmiş ya da erişimi engelliyor olabilir; yeni duyuruları kaçırabilirsin. "
+                  "Claude'a haber ver.",
+                  VENUE_PAGES[0]["url"], priority="high", tags="warning"):
+            state["scrape_alert_sent"] = True
+
+
 def main() -> int:
     state = load_state()
     if os.environ.get("SUMMARY_ONLY") == "1":
@@ -831,6 +857,7 @@ def main() -> int:
             print(f"✗ kazıma hatası: {e}", file=sys.stderr)
         state["last_scrape"] = now_tr().isoformat(timespec="seconds")
         state["last_scrape_found"] = len(set(seen))
+        track_scrape_health(state, bool(seen))
         prune(state)
     else:
         print(f"• Tarama atlandı (son tarama {last[11:16]}); sadece hatırlatmalar kontrol ediliyor")
@@ -844,7 +871,9 @@ def main() -> int:
     print(f"• Toplam {len(state['events'])} etkinlik, {len(with_sale)} tanesinde satış saati var")
     for e in sorted(with_sale, key=lambda x: x["sale_at"]):
         print(f"   - {e['sale_at']}  {e['name']}  [{e['venue']}]")
-    return 0 if (seen or not due) else 1
+    # Tek tük okuma hataları normal; GitHub hata e-postası göndermesin diye her zaman 0.
+    # Uzun süren sorunlar track_scrape_health ile telefona bildiriliyor.
+    return 0
 
 
 if __name__ == "__main__":
