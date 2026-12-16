@@ -37,15 +37,28 @@ SORGULAR = [
     '"askıda bilet" İstanbul',
     '"öğrenciye ücretsiz" İstanbul etkinlik',
     '"üniversite öğrencilerine ücretsiz" İstanbul',
+    'öğrencilere ücretsiz tiyatro İstanbul',
+    'öğrencilere ücretsiz konser İstanbul',
+    'öğrencilere ücretsiz etkinlik İstanbul',
+    'gençlere ücretsiz bilet İstanbul öğrenci',
 ]
 
 # Haber metninde bunlardan biri ve "öğrenci" geçmeli
 UCRETSIZ = ["ücretsiz", "bedava", "askıda bilet", "davetiye", "ücret alınmayacak", "ücret alınmadan"]
-# İstanbul dışını ele: başlıkta başka şehir varsa ve İstanbul/ilçe yoksa atla
-ISTANBUL = ["istanbul", "kadıköy", "beşiktaş", "beyoğlu", "üsküdar", "şişli", "fatih", "bakırköy",
-            "ataşehir", "maltepe", "kartal", "sarıyer", "harbiye", "zorlu", "ibb", "iksv", "akm"]
-BASKA_SEHIR = ["ankara", "izmir", "bursa", "antalya", "eskişehir", "kocaeli", "konya", "adana",
-               "trabzon", "samsun", "kayseri", "gaziantep", "mersin", "diyarbakır", "denizli"]
+# Başlıkta kültür-sanat bağlamı şart (kurs, çorba, yazılım vb. haberleri eler)
+KULTUR = ["bilet", "tiyatro", "konser", "etkinlik", "sahne", "festival", "müze", "sergi", "sinema",
+          "opera", "bale", "gösteri", "dinleti", "oyun", "stand-up", "stand up", "film", "caz", "resital"]
+HARIC = ["kurs", "yks", "lgs", "tyt", "ayt", "çorba", "yemek", "ulaşım", "otobüs", "metro", "gemini",
+         "chatgpt", "abonelik", "internet", "kitap seti", "dershane", "etüt"]
+# Başlıkta İstanbul'a ait bir ad şart
+ISTANBUL = ["istanbul", "ibb", "iksv", "psm", "zorlu", "akm", "harbiye", "cemal reşit rey", "crr",
+            "şehir tiyatroları", "muammer karaca", "forsa", "haldun taner", "kültür ve sanat",
+            "adalar", "arnavutköy", "ataşehir", "avcılar", "bağcılar", "bahçelievler", "bakırköy",
+            "başakşehir", "bayrampaşa", "beşiktaş", "beykoz", "beylikdüzü", "beyoğlu", "büyükçekmece",
+            "çatalca", "çekmeköy", "esenler", "esenyurt", "eyüp", "fatih", "gaziosmanpaşa",
+            "güngören", "kadıköy", "kağıthane", "kartal", "küçükçekmece", "maltepe", "pendik",
+            "sancaktepe", "sarıyer", "silivri", "sultanbeyli", "sultangazi", "şile", "şişli",
+            "tuzla", "ümraniye", "üsküdar", "zeytinburnu"]
 
 
 def load() -> dict:
@@ -87,12 +100,16 @@ def fetch(q: str) -> list[dict]:
 
 def uygun(it: dict) -> bool:
     t = takip.tr_lower(f"{it['title']} {it['desc']}")
-    if "öğrenci" not in t:
-        return False
-    if not any(k in t for k in UCRETSIZ):
-        return False
     title = takip.tr_lower(it["title"])
-    if any(c in title for c in BASKA_SEHIR) and not any(c in t for c in ISTANBUL):
+    # Kaynak adı başlığın sonunda ("- Kaynak"); İstanbul kontrolünde kaynağa bakma
+    title_core = re.sub(r"\s+-\s+[^-]+$", "", title)
+    if "öğrenci" not in t or not any(k in t for k in UCRETSIZ):
+        return False
+    if not any(k in title_core for k in KULTUR):
+        return False
+    if any(k in title_core for k in HARIC):
+        return False
+    if not any(k in title_core for k in ISTANBUL):
         return False
     return datetime.now(takip.TZ) - it["pub"] <= timedelta(days=MAX_AGE_DAYS)
 
