@@ -3615,26 +3615,6 @@
       "age_limit": null,
       "name_from_detail": true
     },
-    "/tr-tr/tiyatro/gulistan-gul-bahcesi": {
-      "name": "Gülistan, Gül Bahçesi Yani",
-      "url": "https://biletinial.com/tr-tr/tiyatro/gulistan-gul-bahcesi?cinemaBranchId=40620",
-      "venue": "İBB Kültür",
-      "source_page": "İBB Kültür",
-      "first_seen": "2026-11-20T23:15:13+03:00",
-      "sale_at": "2026-11-23T11:00+03:00",
-      "sale_text": "23 Kasım Pazartesi 11:00'da satışa açılacak YAKINDA",
-      "initial_notified": true,
-      "reminder_15m_sent": false,
-      "last_seen": "2026-11-27T18:39:22+03:00",
-      "card_text": "TİYATRO Gülistan, Gül Bahçesi Yani 27 Kasım",
-      "excluded": null,
-      "detail_checked_at": "2026-11-23T08:07:09+03:00",
-      "event_type": "Komedi, Dram",
-      "age_limit": 13,
-      "name_from_detail": true,
-      "profil": "normal",
-      "final_check_done": true
-    },
     "/tr-tr/tiyatro/gulnihal-mrnka": {
       "name": "Gülnihal",
       "url": "https://biletinial.com/tr-tr/tiyatro/gulnihal-mrnka?cinemaBranchId=40620",
@@ -5014,9 +4994,9 @@
   "custom_sent": [],
   "daily_digest_date": "2026-12-18",
   "timezone": "Europe/Istanbul",
-  "last_scrape": "2026-12-18T18:08:59+03:00",
-  "last_scrape_found": 88,
+  "last_scrape": "2026-12-18T19:22:43+03:00",
+  "last_scrape_found": 0,
   "weekly_summary_week": "2026-W51",
-  "scrape_fail_streak": 0,
+  "scrape_fail_streak": 1,
   "scrape_alert_sent": false
 }
