@@ -5,53 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
-UID:tr-tr-muzik-adem-aslandogan@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Adem Aslandoğan
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/adem-aslandogan?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/adem-aslandogan?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Adem Aslandoğan
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-ahmet-selcuk-ilkan@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Ahmet Selçuk İlkan
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/ahmet-selcuk-ilkan?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/ahmet-selcuk-ilkan?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Ahmet Selçuk İlkan
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-arzu-sahin@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Arzu Şahin
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/arzu-sahin?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/arzu-sahin?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Arzu Şahin
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-ayhan-sicimoglu-harikalar-bandosu@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261222T170000Z
 DTEND:20261222T171500Z
 SUMMARY:🎟️ Satış: Ayhan Sicimoğlu Harikalar Bandosu
@@ -66,7 +21,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-baba-zula@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261220T170000Z
 DTEND:20261220T171500Z
 SUMMARY:🎟️ Satış: BaBa ZuLa
@@ -81,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-barabar-konser@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T170000Z
 DTEND:20261221T171500Z
 SUMMARY:🎟️ Satış: Barabar Konseri
@@ -95,23 +50,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-birol-topaloglu-konser-etkinligi@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Birol Topaloğlu Konser Etkinliği
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/birol-topaloglu-konser-etkinligi?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/birol-topaloglu-konser-etkinligi?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Birol Topaloğlu Konser Etkinliği
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-can-bonomo@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261223T170000Z
 DTEND:20261223T171500Z
 SUMMARY:🎟️ Satış: Can Bonomo
@@ -126,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-en-uzun-gece---@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261218T140000Z
 DTEND:20261218T141500Z
 SUMMARY:🎟️ Satış: En Uzun Gece
@@ -140,23 +80,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-faruk-k@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Faruk K
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/faruk-k?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/faruk-k?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Faruk K
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-grup-gundogarken-hal-ve-gidis-bsmk@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261219T120000Z
 DTEND:20261219T121500Z
 SUMMARY:🎟️ Satış: Grup Gündoğarken Hal ve Gidiş
@@ -171,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-gunesin-olsun-yasar-aydin-seza-kirgiz@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: "Güneşin Olsun" Yaşar Aydın & Seza Kırgız
@@ -186,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-gunesin-olsun-yasar-aydin-seza-kirgiz-turku-akbayram@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: "Güneşin Olsun" Yaşar Aydın & Seza Kırgız - Türkü Akbayram
@@ -200,53 +125,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-huseyin-karakus@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Hüseyin Karakuş
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/huseyin-karakus?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/huseyin-karakus?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Hüseyin Karakuş
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-jiyan@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Jiyan
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/jiyan?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/jiyan?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Jiyan
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-kader-arabesk-geceler@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Kader / Arabesk Geceler
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/kader-arabesk-geceler?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/kader-arabesk-geceler?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Kader / Arabesk Geceler
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-leman-sam-knsr@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Leman Sam
@@ -260,23 +140,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-ozgur-akdemir@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Özgür Akdemir
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/ozgur-akdemir?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/ozgur-akdemir?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Özgür Akdemir
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-semra-tunc@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Semra Tunç
@@ -291,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-semra-tunc-yasemin-goksu-konseri@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Semra Tunç - Yasemin Göksu Konseri
@@ -306,7 +171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-serhan-bali-ile-beyoglunun-muzikli-tarihi@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261219T120000Z
 DTEND:20261219T121500Z
 SUMMARY:🎟️ Satış: Serhan Bali ile Beyoğlu'nun Müzikli Tarihi
@@ -321,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-sinan-gungor@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Sinan Güngör
@@ -336,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-sinan-gungor-leman-sam-konseri@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Sinan Güngör - Leman Sam Konseri
@@ -350,23 +215,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-telin-dili-olsa-kaptan-ismail-hakki-demircioglu@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Telin Dili Olsa \; Kaptan & İsmail Hakkı Demircioğlu
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/telin-dili-olsa-kaptan-ismail-hakki-demircioglu?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/telin-dili-olsa-kaptan-ismail-hakki-demircioglu?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Telin Dili Olsa \; Kaptan & İsmail Hakkı Demircioğlu
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-turku-bayram@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Türkü Akbayram
@@ -381,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-yasemin-goksu@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T100000Z
 DTEND:20261221T101500Z
 SUMMARY:🎟️ Satış: Yasemin Göksu
@@ -395,23 +245,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-zuhal-karabulut@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Zuhal Karabulut
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/zuhal-karabulut?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/zuhal-karabulut?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Zuhal Karabulut
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261224T170000Z
 DTEND:20261224T171500Z
 SUMMARY:🎟️ Satış: Anna K
@@ -426,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-endophasia@bilet-takip
-DTSTAMP:20261219T115708Z
+DTSTAMP:20261219T122741Z
 DTSTART:20261221T170000Z
 DTEND:20261221T171500Z
 SUMMARY:🎟️ Satış: Endophasia
@@ -436,21 +271,6 @@ URL:https://biletinial.com/tr-tr/tiyatro/endophasia?cinemaBranchId=40620
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:15 dk sonra satış: Endophasia
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-tiyatro-tahtali-koy@bilet-takip
-DTSTAMP:20261219T115708Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:🎟️ Satış: Tahtalı Köy
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/tahtali-koy?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/tiyatro/tahtali-koy?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Tahtalı Köy
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
