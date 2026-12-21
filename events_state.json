@@ -3256,24 +3256,6 @@
       "age_limit": 4,
       "name_from_detail": true
     },
-    "/tr-tr/tiyatro/duende-flamenco-doruk-okuyucu-flamenco-quartet-": {
-      "name": "Duende Flamenco & Doruk Okuyucu Flamenco Quartet",
-      "url": "https://biletinial.com/tr-tr/tiyatro/duende-flamenco-doruk-okuyucu-flamenco-quartet-?cinemaBranchId=40620",
-      "venue": "Forsa Performans Sanatları Merkezi",
-      "source_page": "İBB Kültür",
-      "first_seen": "2026-11-20T23:15:13+03:00",
-      "sale_at": "2026-11-26T15:00+03:00",
-      "sale_text": "26 Kasım Perşembe 15:00'da satışa açılacak YAKINDA",
-      "initial_notified": false,
-      "reminder_15m_sent": false,
-      "last_seen": "2026-11-30T19:52:18+03:00",
-      "card_text": "TİYATRO Duende Flamenco & Doruk Okuyucu Flamenco Quartet 30 Kasım",
-      "excluded": "tür: flamenko",
-      "detail_checked_at": "2026-11-21T00:51:53+03:00",
-      "event_type": "Flamenko",
-      "age_limit": null,
-      "name_from_detail": true
-    },
     "/tr-tr/tiyatro/einsteinin-ihaneti-modasahnesi": {
       "name": "Einstein'ın İhaneti",
       "url": "https://biletinial.com/tr-tr/tiyatro/einsteinin-ihaneti-modasahnesi?cinemaBranchId=40620",
@@ -4500,9 +4482,9 @@
   "custom_sent": [],
   "daily_digest_date": "2026-12-21",
   "timezone": "Europe/Istanbul",
-  "last_scrape": "2026-12-21T18:59:09+03:00",
-  "last_scrape_found": 63,
+  "last_scrape": "2026-12-22T01:50:56+03:00",
+  "last_scrape_found": 0,
   "weekly_summary_week": "2026-W52",
-  "scrape_fail_streak": 0,
+  "scrape_fail_streak": 1,
   "scrape_alert_sent": false
 }
