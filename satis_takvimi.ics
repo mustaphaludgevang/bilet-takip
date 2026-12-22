@@ -6,7 +6,7 @@ X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
 UID:tr-tr-muzik-ayhan-sicimoglu-harikalar-bandosu@bilet-takip
-DTSTAMP:20261222T104544Z
+DTSTAMP:20261222T174429Z
 DTSTART:20261222T170000Z
 DTEND:20261222T171500Z
 SUMMARY:🎟️ Satış: Ayhan Sicimoğlu Harikalar Bandosu
@@ -20,23 +20,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-barabar-konser@bilet-takip
-DTSTAMP:20261222T104544Z
-DTSTART:20261221T170000Z
-DTEND:20261221T171500Z
-SUMMARY:🎟️ Satış: Barabar Konseri
-LOCATION:Forsa PSM
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/barabar-konser?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/barabar-konser?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Barabar Konseri
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-can-bonomo@bilet-takip
-DTSTAMP:20261222T104544Z
+DTSTAMP:20261222T174429Z
 DTSTART:20261223T170000Z
 DTEND:20261223T171500Z
 SUMMARY:🎟️ Satış: Can Bonomo
@@ -51,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
-DTSTAMP:20261222T104544Z
+DTSTAMP:20261222T174429Z
 DTSTART:20261224T170000Z
 DTEND:20261224T171500Z
 SUMMARY:🎟️ Satış: Anna K
@@ -61,21 +46,6 @@ URL:https://biletinial.com/tr-tr/tiyatro/anna-k-ibb-kultur?cinemaBranchId=40620
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:15 dk sonra satış: Anna K
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-tiyatro-endophasia@bilet-takip
-DTSTAMP:20261222T104544Z
-DTSTART:20261221T170000Z
-DTEND:20261221T171500Z
-SUMMARY:🎟️ Satış: Endophasia
-LOCATION:Forsa Performans Sanatları Merkezi
-DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/endophasia?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/tiyatro/endophasia?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Endophasia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

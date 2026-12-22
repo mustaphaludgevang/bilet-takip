@@ -2559,24 +2559,6 @@
       "name_from_detail": true,
       "profil": "normal"
     },
-    "/tr-tr/muzik/quartet-dinleti": {
-      "name": "Quartet Dinleti",
-      "url": "https://biletinial.com/tr-tr/muzik/quartet-dinleti?cinemaBranchId=40264",
-      "venue": "Muammer Karaca Tiyatrosu",
-      "source_page": "Muammer Karaca Tiyatrosu",
-      "first_seen": "2026-11-20T23:15:13+03:00",
-      "sale_at": null,
-      "sale_text": null,
-      "initial_notified": false,
-      "reminder_15m_sent": false,
-      "last_seen": "2026-12-01T18:59:20+03:00",
-      "card_text": "MÜZİK Quartet Dinleti 1 Aralık",
-      "excluded": "kelime: dinleti",
-      "detail_checked_at": "2026-11-20T23:15:13+03:00",
-      "event_type": "Dinleti",
-      "age_limit": null,
-      "name_from_detail": true
-    },
     "/tr-tr/muzik/semra-tunc": {
       "name": "Semra Tunç",
       "url": "https://biletinial.com/tr-tr/muzik/semra-tunc?cinemaBranchId=40620",
@@ -4482,9 +4464,9 @@
   "custom_sent": [],
   "daily_digest_date": "2026-12-22",
   "timezone": "Europe/Istanbul",
-  "last_scrape": "2026-12-22T13:45:44+03:00",
-  "last_scrape_found": 59,
+  "last_scrape": "2026-12-22T20:44:29+03:00",
+  "last_scrape_found": 0,
   "weekly_summary_week": "2026-W52",
-  "scrape_fail_streak": 0,
+  "scrape_fail_streak": 1,
   "scrape_alert_sent": false
 }
