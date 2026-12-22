@@ -6,7 +6,7 @@ X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
 UID:tr-tr-muzik-ayhan-sicimoglu-harikalar-bandosu@bilet-takip
-DTSTAMP:20261222T033521Z
+DTSTAMP:20261222T104544Z
 DTSTART:20261222T170000Z
 DTEND:20261222T171500Z
 SUMMARY:🎟️ Satış: Ayhan Sicimoğlu Harikalar Bandosu
@@ -21,7 +21,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-barabar-konser@bilet-takip
-DTSTAMP:20261222T033521Z
+DTSTAMP:20261222T104544Z
 DTSTART:20261221T170000Z
 DTEND:20261221T171500Z
 SUMMARY:🎟️ Satış: Barabar Konseri
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-muzik-can-bonomo@bilet-takip
-DTSTAMP:20261222T033521Z
+DTSTAMP:20261222T104544Z
 DTSTART:20261223T170000Z
 DTEND:20261223T171500Z
 SUMMARY:🎟️ Satış: Can Bonomo
@@ -50,143 +50,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tr-tr-muzik-gunesin-olsun-yasar-aydin-seza-kirgiz@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: "Güneşin Olsun" Yaşar Aydın & Seza Kırgız
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/gunesin-olsun-yasar-aydin-seza-kirgiz?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/gunesin-olsun-yasar-aydin-seza-kirgiz?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: "Güneşin Olsun" Yaşar Aydın & Seza Kırgız
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-gunesin-olsun-yasar-aydin-seza-kirgiz-turku-akbayram@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: "Güneşin Olsun" Yaşar Aydın & Seza Kırgız - Türkü Akbayram
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/gunesin-olsun-yasar-aydin-seza-kirgiz-turku-akbayram?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/gunesin-olsun-yasar-aydin-seza-kirgiz-turku-akbayram?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: "Güneşin Olsun" Yaşar Aydın & Seza Kırgız - Türkü Akbayram
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-leman-sam-knsr@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Leman Sam
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/leman-sam-knsr?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/leman-sam-knsr?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Leman Sam
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-semra-tunc@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Semra Tunç
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/semra-tunc?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/semra-tunc?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Semra Tunç
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-semra-tunc-yasemin-goksu-konseri@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Semra Tunç - Yasemin Göksu Konseri
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/semra-tunc-yasemin-goksu-konseri?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/semra-tunc-yasemin-goksu-konseri?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Semra Tunç - Yasemin Göksu Konseri
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-sinan-gungor@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Sinan Güngör
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/sinan-gungor?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/sinan-gungor?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Sinan Güngör
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-sinan-gungor-leman-sam-konseri@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Sinan Güngör - Leman Sam Konseri
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/sinan-gungor-leman-sam-konseri?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/sinan-gungor-leman-sam-konseri?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Sinan Güngör - Leman Sam Konseri
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-turku-bayram@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Türkü Akbayram
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/turku-bayram?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/turku-bayram?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Türkü Akbayram
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tr-tr-muzik-yasemin-goksu@bilet-takip
-DTSTAMP:20261222T033521Z
-DTSTART:20261221T100000Z
-DTEND:20261221T101500Z
-SUMMARY:🎟️ Satış: Yasemin Göksu
-LOCATION:İBB Kültür
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/yasemin-goksu?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/yasemin-goksu?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Yasemin Göksu
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
-DTSTAMP:20261222T033521Z
+DTSTAMP:20261222T104544Z
 DTSTART:20261224T170000Z
 DTEND:20261224T171500Z
 SUMMARY:🎟️ Satış: Anna K
@@ -201,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-endophasia@bilet-takip
-DTSTAMP:20261222T033521Z
+DTSTAMP:20261222T104544Z
 DTSTART:20261221T170000Z
 DTEND:20261221T171500Z
 SUMMARY:🎟️ Satış: Endophasia
