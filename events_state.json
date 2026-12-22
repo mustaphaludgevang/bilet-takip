@@ -4482,9 +4482,9 @@
   "custom_sent": [],
   "daily_digest_date": "2026-12-21",
   "timezone": "Europe/Istanbul",
-  "last_scrape": "2026-12-22T01:50:56+03:00",
+  "last_scrape": "2026-12-22T06:35:21+03:00",
   "last_scrape_found": 0,
   "weekly_summary_week": "2026-W52",
-  "scrape_fail_streak": 1,
+  "scrape_fail_streak": 2,
   "scrape_alert_sent": false
 }
