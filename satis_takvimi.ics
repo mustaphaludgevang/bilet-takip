@@ -5,23 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
-UID:tr-tr-muzik-ayhan-sicimoglu-harikalar-bandosu@bilet-takip
-DTSTAMP:20261223T164345Z
-DTSTART:20261222T170000Z
-DTEND:20261222T171500Z
-SUMMARY:🎟️ Satış: Ayhan Sicimoğlu Harikalar Bandosu
-LOCATION:Forsa PSM
-DESCRIPTION:https://biletinial.com/tr-tr/muzik/ayhan-sicimoglu-harikalar-bandosu?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/muzik/ayhan-sicimoglu-harikalar-bandosu?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Ayhan Sicimoğlu Harikalar Bandosu
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tr-tr-muzik-can-bonomo@bilet-takip
-DTSTAMP:20261223T164345Z
+DTSTAMP:20261223T213813Z
 DTSTART:20261223T170000Z
 DTEND:20261223T171500Z
 SUMMARY:🎟️ Satış: Can Bonomo
@@ -36,7 +21,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
-DTSTAMP:20261223T164345Z
+DTSTAMP:20261223T213813Z
 DTSTART:20261224T170000Z
 DTEND:20261224T171500Z
 SUMMARY:🎟️ Satış: Anna K
