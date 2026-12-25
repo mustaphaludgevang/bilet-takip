@@ -4,19 +4,4 @@ PRODID:-//bilet-takip//biletinial//TR
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Bilet Satış Saatleri
 X-WR-TIMEZONE:Europe/Istanbul
-BEGIN:VEVENT
-UID:tr-tr-tiyatro-anna-k-ibb-kultur@bilet-takip
-DTSTAMP:20261225T151056Z
-DTSTART:20261224T170000Z
-DTEND:20261224T171500Z
-SUMMARY:🎟️ Satış: Anna K
-LOCATION:Forsa Performans Sanatları Merkezi
-DESCRIPTION:https://biletinial.com/tr-tr/tiyatro/anna-k-ibb-kultur?cinemaBranchId=40620
-URL:https://biletinial.com/tr-tr/tiyatro/anna-k-ibb-kultur?cinemaBranchId=40620
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15 dk sonra satış: Anna K
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
 END:VCALENDAR
