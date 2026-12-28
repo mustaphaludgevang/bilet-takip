@@ -4098,11 +4098,11 @@
     }
   },
   "custom_sent": [],
-  "daily_digest_date": "2026-12-27",
+  "daily_digest_date": "2026-12-28",
   "timezone": "Europe/Istanbul",
-  "last_scrape": "2026-12-28T05:36:13+03:00",
-  "last_scrape_found": 21,
-  "weekly_summary_week": "2026-W52",
-  "scrape_fail_streak": 0,
+  "last_scrape": "2026-12-28T13:20:24+03:00",
+  "last_scrape_found": 0,
+  "weekly_summary_week": "2026-W53",
+  "scrape_fail_streak": 1,
   "scrape_alert_sent": false
 }
